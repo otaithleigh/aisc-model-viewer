@@ -63,7 +63,7 @@ const app = new App({
         {
             name: 'more fun',
             items: [
-                new HtmlItem({ name: 'See it on the steel sculpture', content: '<span style="color: red">(coming later)</span>' }),
+                // new HtmlItem({ name: 'See it on the steel sculpture', content: '<span style="color: red">(coming later)</span>' }),
                 new HtmlItem({ name: 'Extra stuff', content: extraStuff }),
             ]
         }
