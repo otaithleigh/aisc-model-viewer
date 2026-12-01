@@ -9,17 +9,16 @@
          MathJax itself is loaded. -->
     <script>
         MathJax = {
-            chtml: {
-                scale: 0.95, // MathJax by default auto-scales the font size;
-                             // it's a little big with the selected body font
+            output: {
+                font: 'mathjax-stix2',
                 displayAlign: 'left',
-                displayIndent: '1em'
+                displayIndent: '1em',
             }
         }
     </script>
     <!-- These scripts deliver MathJax. -->
     <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml-nofont.js"></script>
 </head>
 <body>
     <nav class="header">
