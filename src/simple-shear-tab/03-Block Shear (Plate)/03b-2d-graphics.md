@@ -4,12 +4,12 @@
 The limit state of block shear for the plate is illustrated with the following
 2D graphics.
 
-The gross area subject to shear ($A_{gv}$) is the gross area from the
-centerline of the top bolt to the bottom side of the plate.
-
 <figure>
 <img src="./03b-BlockShear-1.svg" style="width: 100%"/>
 </figure>
+
+The gross area subject to shear ($A_{gv}$) is the gross area from the
+centerline of the top bolt to the bottom side of the plate.
 
 The net area subject to shear ($A_{nv}$) is the gross area subject to shear 
 minus the material removed for three and a half bolt holes. Since this is a net 
