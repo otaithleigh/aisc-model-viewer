@@ -4,6 +4,7 @@ import pathToFullModel from './01-Full Model/01a-Full Model Shear Tab.glb'
 import pathToShearYieldModel from './02-Shear (Plate)/02a-Shear Yield (plate).glb'
 import pathToShearRuptureModel from './02-Shear (Plate)/02b-Shear Rupture (plate).glb'
 import pathToBlockShearModel from './03-Block Shear (Plate)/03a-Block Shear.glb'
+import pathToBoltShearModel from './04-Shear Transfer at Bolt Holes/04a-Bolt Shear Full Beam.glb'
 import pathToBearingPlateModel from './04-Shear Transfer at Bolt Holes/04b-Bearing at Plate.glb'
 import pathToTearoutModel from './04-Shear Transfer at Bolt Holes/04c-Bearing and Tearout at plate.glb'
 import pathToBearingWebModel from './04-Shear Transfer at Bolt Holes/04d-Bearing at the Web.glb'
@@ -47,7 +48,7 @@ const app = new App({
         {
             name: 'shear transfer at bolt holes',
             items: [
-                new HtmlItem({ name: 'Bolt shear', content: '<span style="color: red">(coming soon)</span>' }),
+                new Model({ name: 'Bolt shear', path: pathToBoltShearModel, rotation: 280 }),
                 new Model({ name: 'Bearing (plate)', path: pathToBearingPlateModel, rotation: 170 }),
                 new Model({ name: 'Bearing & tearout (plate)', path: pathToTearoutModel, rotation: 170 }),
                 new Model({ name: 'Bearing (web)', path: pathToBearingWebModel, rotation: 280 }),
