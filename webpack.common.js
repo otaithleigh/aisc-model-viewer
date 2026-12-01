@@ -21,6 +21,7 @@ module.exports = {
         buckling_double_angle: './src/buckling-double-angle/buckling-double-angle.ts',
         // Simple shear connections
         simple_shear_tab: './src/simple-shear-tab/simple-shear-tab.ts',
+        simple_double_angle: './src/simple-double-angle/simple-double-angle.ts',
     },
     module: {
         rules: [
@@ -132,6 +133,12 @@ module.exports = {
             template: './src/app.ejs',
             chunks: ['simple_shear_tab']
         }),
+        new HtmlWebpackPlugin({
+            title: 'Double Angle (All-Bolted)',
+            filename: 'simple-double-angle/index.html',
+            template: './src/app.ejs',
+            chunks: ['simple_double_angle']
+        })
     ],
     output: {
         filename: '[name].bundle.js',
