@@ -5,7 +5,8 @@ The limit states for shear yielding and shear rupture of the plate are
 illustrated with the following 2D graphics.
 
 <figure>
-![](./02c-Shear Tab - Plate Shear Graphic.svg)
+<img src="./02c-ShearPlate-1.svg" style="width: 100%">
+<img src="./02c-ShearPlate-2.svg" style="width: 100%">
 </figure>
 
 The net shear area of the plate ($A_{nt}$) is equal to the gross area of the
