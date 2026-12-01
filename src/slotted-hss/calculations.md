@@ -165,7 +165,7 @@ Calculate the effective area of a single weld.
 
 $$ \begin{align}
     A_{we} &= (\text{effective throat})(\text{effective length}) \\
-           &= \left[(\tfrac{1}{4}~{\rm in.}) \cos{45^\circ}\right] (12~{\rm in.}) \\
+           &= \left[(\tfrac{5}{16}~{\rm in.}) \cos{45^\circ}\right] (12~{\rm in.}) \\
            &= 2.65~{\rm in.}^2
 \end{align} $$
 
